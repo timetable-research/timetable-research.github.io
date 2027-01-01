@@ -127,7 +127,7 @@ p { margin: 10px 0; }
 .stats { list-style: none; display: flex; gap: 12px; padding: 0; margin: 0 0 36px; }
 .stats li { flex: 1; background: var(--soft); border-radius: 12px; padding: 14px 16px; color: var(--muted); font-size: 14px; }
 .stats b { display: block; color: var(--text); font-size: 26px; line-height: 1.2; font-weight: 700; }
-.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 44px; }
+.tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-bottom: 44px; }
 .tile { display: flex; flex-direction: column; gap: 8px; padding: 18px; border: 1px solid var(--line); border-radius: 14px; color: var(--text); transition: border-color .15s, transform .15s; }
 .tile:hover { text-decoration: none; border-color: var(--link); transform: translateY(-2px); }
 .tile-head { font-size: 18px; font-weight: 700; }
